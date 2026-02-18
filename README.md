@@ -1,23 +1,47 @@
-Snake and Ladder Game – Java (OOP Design)
+# Snake and Ladder Game – Java (OOP Design)
 
-A console-based Snake and Ladder game built using Java to practice object-oriented programming and clean design principles.
+A console-based Snake and Ladder game developed using Java to strengthen object-oriented programming fundamentals and clean system design.
 
-Tech Stack:
+This project focuses on modeling real-world entities and building a modular, maintainable backend structure rather than UI or graphics.
+
+---
+
+## 🔹 Features
+- Console-based Snake and Ladder gameplay
+- Modular design using Object-Oriented Programming principles
+- Clear separation of responsibilities across classes
+- Extensible structure supporting multiple players
+- Clean and readable backend logic
+
+---
+
+## 🔹 Design Overview
+The application is structured using core OOP concepts:
+
+- `Game` – Controls game flow and coordination
+- `Board` – Represents the game board
+- `Player` – Stores player details and position
+- `Snake` & `Ladder` – Board elements affecting player movement
+- `Dice` – Handles random dice roll logic
+
+Encapsulation and abstraction are applied to keep the design clean and maintainable.
+
+---
+
+## 🔹 Tech Stack
 - Java
-- OOP (Encapsulation, Abstraction)
+- Object-Oriented Programming (OOP)
 
-Features:
-- Modular design with Game, Board, Player, Snake, Ladder, and Dice classes
-- Supports multiple players
-- Clean and extensible backend logic
+---
 
-Project Structure:
-- Main.java
-- Game.java
-- Board.java
-- BoardElement.java
-- BoardElementType (Enum)
-- Player.java
-- Snake.java
-- Ladder.java
-- Dice.java
+## 🔹 How to Run
+1. Clone the repository
+2. Open the project in any Java-supported IDE (IntelliJ / Eclipse / VS Code)
+3. Compile and run the main `Main` class
+
+---
+
+## 🔹 Learning Outcomes
+- Improved understanding of OOP principles
+- Better grasp of class relationships and system design
+- Experience writing structured and maintainable Java code
